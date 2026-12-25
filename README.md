@@ -83,6 +83,9 @@ Original skills written for this project live under [`skills/`](skills/README.md
 - [write-pr-description](skills/write-pr-description/SKILL.md)
 - [bug-triage](skills/bug-triage/SKILL.md)
 - [api-docs-writer](skills/api-docs-writer/SKILL.md)
+- [electron-architecture-mastery](skills/electron-architecture-mastery/SKILL.md) — contract-first Electron layers, hardened windows, sidecars, and packaging
+- [universal-platform-connector](skills/universal-platform-connector/SKILL.md) — host + adapter + tool-spec bridges to CAD, design, office, and CLI apps
+- [ai-harness-architecture](skills/ai-harness-architecture/SKILL.md) — server-side agent loop, tools, approvals, streaming, and crash recovery
 - [data-csv-analysis](skills/data-csv-analysis/SKILL.md)
 - [landing-page-copy](skills/landing-page-copy/SKILL.md)
 - [seo-audit](skills/seo-audit/SKILL.md)
