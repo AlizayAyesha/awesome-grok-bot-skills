@@ -86,6 +86,11 @@ Original skills written for this project live under [`skills/`](skills/README.md
 - [electron-architecture-mastery](skills/electron-architecture-mastery/SKILL.md) — contract-first Electron layers, hardened windows, sidecars, and packaging
 - [universal-platform-connector](skills/universal-platform-connector/SKILL.md) — host + adapter + tool-spec bridges to CAD, design, office, and CLI apps
 - [ai-harness-architecture](skills/ai-harness-architecture/SKILL.md) — server-side agent loop, tools, approvals, streaming, and crash recovery
+- [robust-auth-pkce-architecture](skills/robust-auth-pkce-architecture/SKILL.md) — PKCE browser-handoff sign-in, token custody, device sessions, and admin OTP/MFA
+- [stripe-billing-wallet-architecture](skills/stripe-billing-wallet-architecture/SKILL.md) — Stripe checkout, signed webhooks, credit wallet, and append-only ledger
+- [cicd-cdn-release-architecture](skills/cicd-cdn-release-architecture/SKILL.md) — CI gates, signing, immutable CDN artifacts, channels, and rollback
+- [agents-md-repo-map](skills/agents-md-repo-map/SKILL.md) — root and per-area AGENTS.md maps that stop agent research loops
+- [supabase-resend-auth-stack](skills/supabase-resend-auth-stack/SKILL.md) — Supabase Auth, Prisma/Postgres, and Resend transactional email
 - [data-csv-analysis](skills/data-csv-analysis/SKILL.md)
 - [landing-page-copy](skills/landing-page-copy/SKILL.md)
 - [seo-audit](skills/seo-audit/SKILL.md)
