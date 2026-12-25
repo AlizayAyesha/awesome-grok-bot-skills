@@ -50,6 +50,21 @@ flowchart TB
 
 Topic coverage (every item from the source list, plus extras such as SPF/DKIM/DMARC and payment webhook idempotency) is in [COVERAGE.md](skills/fullstack-vibe-coder/COVERAGE.md).
 
+## Featured: Production Architecture Pack (8 Skills)
+
+Eight original skills for the production layers that sit next to [`fullstack-vibe-coder`](skills/fullstack-vibe-coder/SKILL.md). Each one covers a single layer. Open the skill that matches the work you are doing.
+
+| Skill | Layer | When to use |
+| --- | --- | --- |
+| [electron-architecture-mastery](skills/electron-architecture-mastery/SKILL.md) | Desktop shell | Contract-first Electron layers, hardened windows, sidecars (`host.exe`), and packaging |
+| [universal-platform-connector](skills/universal-platform-connector/SKILL.md) | Platform bridges | Host + adapter + tool-spec bridges to CAD (Rhino, Blender), design, office, and CLI apps |
+| [ai-harness-architecture](skills/ai-harness-architecture/SKILL.md) | Agent runtime | Server-side agent loop, modes, hash-bound approvals, SSE streaming, and crash recovery |
+| [robust-auth-pkce-architecture](skills/robust-auth-pkce-architecture/SKILL.md) | Auth & sessions | PKCE browser-handoff sign-in, token custody, device sessions, admin OTP/MFA, and scoped test grants |
+| [supabase-resend-auth-stack](skills/supabase-resend-auth-stack/SKILL.md) | Auth, data & email | Supabase Auth (PKCE, password, server-owned OTP), Prisma + Postgres/RLS/pooling, and Resend email |
+| [stripe-billing-wallet-architecture](skills/stripe-billing-wallet-architecture/SKILL.md) | Billing & credits | Stripe checkout/portal, signed & deduplicated webhooks, credit wallet holds/settlement, and append-only ledger |
+| [cicd-cdn-release-architecture](skills/cicd-cdn-release-architecture/SKILL.md) | Release & delivery | CI gates, OIDC code signing, immutable CDN/R2 artifacts, `latest.yml` update feeds, channels, and rollback |
+| [agents-md-repo-map](skills/agents-md-repo-map/SKILL.md) | Agent repo maps | Root and per-area `AGENTS.md` maps that stop AI coding agents from looping in research sprees |
+
 ## What a Grok Bot skill looks like
 
 A skill is a `SKILL.md` file with YAML frontmatter (`name` and `description`) and instructions. The `description` is the one-line **when to use** signal an agent matches against. Put deeper notes in sibling `references/` files and tell the agent when to open them.
@@ -76,28 +91,36 @@ Official skills from other tools (Claude Code, Codex, Cursor, and so on) often u
 
 ## Starter skills in this repo
 
-Original skills written for this project live under [`skills/`](skills/README.md):
+21 original skills written for this project live under [`skills/`](skills/README.md). Grouped for scanning:
+
+### Full-Stack & Architecture
 
 - [fullstack-vibe-coder](skills/fullstack-vibe-coder/SKILL.md) — production-ready full-stack reviews (featured above)
-- [code-review](skills/code-review/SKILL.md)
-- [write-pr-description](skills/write-pr-description/SKILL.md)
-- [bug-triage](skills/bug-triage/SKILL.md)
-- [api-docs-writer](skills/api-docs-writer/SKILL.md)
 - [electron-architecture-mastery](skills/electron-architecture-mastery/SKILL.md) — contract-first Electron layers, hardened windows, sidecars, and packaging
 - [universal-platform-connector](skills/universal-platform-connector/SKILL.md) — host + adapter + tool-spec bridges to CAD, design, office, and CLI apps
 - [ai-harness-architecture](skills/ai-harness-architecture/SKILL.md) — server-side agent loop, tools, approvals, streaming, and crash recovery
 - [robust-auth-pkce-architecture](skills/robust-auth-pkce-architecture/SKILL.md) — PKCE browser-handoff sign-in, token custody, device sessions, and admin OTP/MFA
+- [supabase-resend-auth-stack](skills/supabase-resend-auth-stack/SKILL.md) — Supabase Auth, Prisma/Postgres, and Resend transactional email
 - [stripe-billing-wallet-architecture](skills/stripe-billing-wallet-architecture/SKILL.md) — Stripe checkout, signed webhooks, credit wallet, and append-only ledger
 - [cicd-cdn-release-architecture](skills/cicd-cdn-release-architecture/SKILL.md) — CI gates, signing, immutable CDN artifacts, channels, and rollback
 - [agents-md-repo-map](skills/agents-md-repo-map/SKILL.md) — root and per-area AGENTS.md maps that stop agent research loops
-- [supabase-resend-auth-stack](skills/supabase-resend-auth-stack/SKILL.md) — Supabase Auth, Prisma/Postgres, and Resend transactional email
-- [data-csv-analysis](skills/data-csv-analysis/SKILL.md)
-- [landing-page-copy](skills/landing-page-copy/SKILL.md)
-- [seo-audit](skills/seo-audit/SKILL.md)
-- [linkedin-post-humanizer](skills/linkedin-post-humanizer/SKILL.md)
-- [x-thread-writer](skills/x-thread-writer/SKILL.md)
-- [competitor-research](skills/competitor-research/SKILL.md)
-- [meeting-notes-to-actions](skills/meeting-notes-to-actions/SKILL.md)
+
+### Engineering & Docs
+
+- [code-review](skills/code-review/SKILL.md) — reviewing a pull request or diff for defects and risk
+- [write-pr-description](skills/write-pr-description/SKILL.md) — writing a PR title and body from a branch or diff
+- [bug-triage](skills/bug-triage/SKILL.md) — classifying a bug or stack trace and proposing the next check
+- [api-docs-writer](skills/api-docs-writer/SKILL.md) — documenting HTTP/GraphQL endpoints from real handlers or schemas
+
+### Growth, Research & Ops
+
+- [data-csv-analysis](skills/data-csv-analysis/SKILL.md) — profiling and summarizing a CSV or table the user provided
+- [landing-page-copy](skills/landing-page-copy/SKILL.md) — drafting headline, benefits, and CTA copy for a landing page
+- [seo-audit](skills/seo-audit/SKILL.md) — auditing a public page for crawl and on-page SEO issues
+- [linkedin-post-humanizer](skills/linkedin-post-humanizer/SKILL.md) — rewriting a LinkedIn post so it sounds like a person
+- [x-thread-writer](skills/x-thread-writer/SKILL.md) — drafting an X post or numbered thread
+- [competitor-research](skills/competitor-research/SKILL.md) — building an evidence-based competitor comparison brief
+- [meeting-notes-to-actions](skills/meeting-notes-to-actions/SKILL.md) — turning notes or a transcript into decisions and action items
 - [cold-email-draft](skills/cold-email-draft/SKILL.md) — draft only, never auto-send
 
 ## Curated index
